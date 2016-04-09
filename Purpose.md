@@ -1,5 +1,5 @@
 # Background
-Coincide is being developed as an alternative to Bitcoin, intending not to replace Bitcoin, but to supplement it. Bitcoin will remain the best online private cryptocurrency, even if Coincide delivers on all of its promises. However, the block-chain concept shows potential for growth, and the idea of automated governance looks promising through the block-chain.
+Coincide is being developed as supplement to Bitcoin. Bitcoin will remain the an option for a private cryptocurrency, even if Coincide delivers on all of its promises. However, the block-chain concept shows potential for growth, and the idea of automated governance looks promising through the block-chain.
 
 It has been shown that more things can be managed through the block-chain, such as:
 
