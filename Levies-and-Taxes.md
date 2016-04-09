@@ -15,4 +15,6 @@ Types of levies and taxes:
   * Speculation tax
 
 
+# Fees
+Fees are added to transactions by 
 Types of fees:
