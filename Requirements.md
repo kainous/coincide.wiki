@@ -1,6 +1,6 @@
 The following requirements are aggressive:
 
-[[Certification Authorities]]
+[[Certification Authority]]
 
 [[Governance Board]]
 
