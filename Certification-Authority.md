@@ -13,6 +13,8 @@ Examples of these are:
 * Government agencies that register citizen IDs
 
 # Certificates
+TBD - Information in this section will include certificates that are necessary for the operation of the system. Those certificates necessary for operation of coincide are not the only kinds supported, as any certificate could end up on the block-chain. Try to use already defined standards wherever possible.
+
 
 # Private Information in Certificates
 Certificates on the block-chain must not permit private information. It is the responsibility of a certificate authority to ensure that they are not placing private information on the block-chain. If a private key is ever taken, the block-chain is essentially eternal, and that private information will become public after that time. If a certificate authority is found to be placing private information on the block-chain, a revocation will be made to the authority.
